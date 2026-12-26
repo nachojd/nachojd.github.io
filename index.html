@@ -1,342 +1,203 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es" data-lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-    <title>{ ID }</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="estilo.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-es="Ignacio J. Dahuc — Datos y productos de software" data-en="Ignacio J. Dahuc — Data &amp; software products">Ignacio J. Dahuc — Datos y productos de software</title>
+<meta id="meta-desc" name="description" content="Portfolio de Ignacio J. Dahuc: análisis de datos con SQL y Python, un caso real de 121 presupuestos y productos de software en producción (abmshop, Vale Cuatro). Paso de los Libres, Argentina." data-es="Portfolio de Ignacio J. Dahuc: análisis de datos con SQL y Python, un caso real de 121 presupuestos y productos de software en producción (abmshop, Vale Cuatro). Paso de los Libres, Argentina." data-en="Portfolio of Ignacio J. Dahuc: data analysis with SQL and Python, a real case study on 121 quotes, and software products in production (abmshop, Vale Cuatro). Paso de los Libres, Argentina.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ignacio J. Dahuc — Datos y productos de software" data-es="Ignacio J. Dahuc — Datos y productos de software" data-en="Ignacio J. Dahuc — Data &amp; software products">
+<meta property="og:description" content="Análisis de datos con SQL y Python y productos de software en producción." data-es="Análisis de datos con SQL y Python y productos de software en producción." data-en="Data analysis with SQL and Python and software products in production.">
+<meta name="theme-color" content="#0B2240">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2240'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EID%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+<script src="script.js" defer></script>
 </head>
-
 <body>
+<a class="skip-link" href="#contenido"><span lang="es">Saltar al contenido</span><span lang="en">Skip to content</span></a>
 
-    <!-- SECCIÓN INICIO -->
-    <section id="inicio">
-        <div class="contenido">
-            <header>
-                <div class="contenido-header">
-                    <h1>{ JDev }</h1>
-                    <nav id="nav" class="">
-                        <ul id="links">
-                            <li><a href="#inicio" class="seleccionado" onclick="seleccionar(this)">INICIO</a></li>
-                            <li><a href="#sobremi" onclick="seleccionar(this)" >SOBRE MI</a></li>
-                            <li><a href="#habilidades" onclick="seleccionar(this)">HABILIDADES</a></li>
-                            <li><a href="#portfolio" onclick="seleccionar(this)">PROYECTOS</a></li>
-                            <!-- <li><a href="#contacto" onclick="seleccionar(this)">CONTACTO</a></li> -->
-                        </ul>
-                    </nav>
-
-                    <!-- Iconos del menu responsive -->
-                    <div id="icono-nav" onclick="responsiveMenu()">
-                        <i class="fa-solid fa-bars"></i>
-                    </div>
-
-                    <!-- Iconos de las redes sociales -->
-                    <!-- <div class="redes">
-                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
-                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
-                        <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
-                    </div> -->
-                </div>
-            </header>
-            <div class="presentacion">
-                <p class="bienvenida">Bienvenido</p>
-                <h2><span>Ignacio J. Dahuc</span><br>Desarrollador Web</h2>
-                <!-- <p class="descripcion">Bienvenido a mi portfolio</p> -->
-                <!-- <a href="#portfolio">Ir al portfolio</a> -->
-
-            </div>
-        </div>
-    </section>
-
-    <!-- SECCIÓN SOBRE MÍ -->
-    <section id="sobremi">
-        <!-- <div class="contenedor-foto">
-            <img src="img/foto.jpg" alt="">
-        </div> -->
-        <div class="sobremi">
-            <p class="titulo-seccion">Sobre mi</p>
-            <h2>Hola, soy <span>Ignacio Dahuc</span></h2>
-            <!-- <h3>Desarrollador Web</h3> -->
-            <p>Tengo 23 años y actualmente estoy estudiando la carrera de Técnico Universitario en Programación</p>
-            <p>en la Universidad Tecnológica Nacional Facultad Regional San Rafael.</p>
-            <p>Apasionado de la tecnologia de toda la vida e iniciado en el rubro de la Programación</p>
-            <p>hace dos años, me encuentro hoy en día buscando mi primer oportunidad laboral en el rubro. </p>
-            <a href="archivos/Ignacio J. Dahuc.pdf" download="Ignacio J. Dahuc.pdf">Descargar CV</a>
-        </div>
-    </section>
-
-    <!-- SECCIÓN SERVICIOS -->
-    <!-- <section id="servicios">
-
-        <h3 class="titulo-seccion">MY SERVICES</h3>
-
-        <div class="fila">
-
-            <div class="servicio">
-                <span class="icono"><i class="fa-solid fa-code"></i></span>
-                <h4>Web Sites Design</h4>
-                <hr>
-                <ul class="servicios-tag">
-                    <li>Web</li>
-                    <li>Graphic</li>
-                    <li>SEO</li>
-                </ul>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Harum quia recusandae voluptate vero totam assumenda</p>
-            </div>
-
-            <div class="servicio">
-                <span class="icono"><i class="fa-solid fa-code"></i></span>
-                <h4>Web Sites Design</h4>
-                <hr>
-                <ul class="servicios-tag">
-                    <li>Web</li>
-                    <li>Graphic</li>
-                    <li>SEO</li>
-                </ul>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Harum quia recusandae voluptate vero totam assumenda</p>
-            </div>
-
-            <div class="servicio">
-                <span class="icono"><i class="fa-solid fa-code"></i></span>
-                <h4>Web Sites Design</h4>
-                <hr>
-                <ul class="servicios-tag">
-                    <li>Web</li>
-                    <li>Graphic</li>
-                    <li>SEO</li>
-                </ul>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Harum quia recusandae voluptate vero totam assumenda</p>
-            </div>
-
-        </div>
-
-        <div class="fila">
-
-            <div class="servicio">
-                <span class="icono"><i class="fa-solid fa-code"></i></span>
-                <h4>Web Sites Design</h4>
-                <hr>
-                <ul class="servicios-tag">
-                    <li>Web</li>
-                    <li>Graphic</li>
-                    <li>SEO</li>
-                </ul>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Harum quia recusandae voluptate vero totam assumenda</p>
-            </div>
-
-            <div class="servicio">
-                <span class="icono"><i class="fa-solid fa-code"></i></span>
-                <h4>Web Sites Design</h4>
-                <hr>
-                <ul class="servicios-tag">
-                    <li>Web</li>
-                    <li>Graphic</li>
-                    <li>SEO</li>
-                </ul>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Harum quia recusandae voluptate vero totam assumenda</p>
-            </div>
-
-            <div class="servicio">
-                <span class="icono"><i class="fa-solid fa-code"></i></span>
-                <h4>Web Sites Design</h4>
-                <hr>
-                <ul class="servicios-tag">
-                    <li>Web</li>
-                    <li>Graphic</li>
-                    <li>SEO</li>
-                </ul>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Harum quia recusandae voluptate vero totam assumenda</p>
-            </div>
-
-        </div>
-
-    </section> -->
-
-    <!-- SECCIÓN HABILIDADES -->
-    <div class="contenedor-skills" id="habilidades">
-        <h3>HABILIDADES</h3>
-        <div class="skill">
-            <div class="info">
-                <p><span class="lista"></span>Html</p>
-            </div>
-        </div>
-
-        <div class="skill">
-            <div class="info">
-                <p><span class="lista"></span>CSS</p>
-            </div>
-        </div>
-
-        <div class="skill">
-            <div class="info">
-                <p><span class="lista"></span>JavaScript</p>
-            </div>
-        </div>
-
-        <div class="skill">
-            <div class="info">
-                <p><span class="lista"></span>TypeScript</p>
-            </div>
-        </div>
-
-        <div class="skill">
-            <div class="info">
-                <p><span class="lista"></span>Bases de Datos SQL</p>
-            </div>
-        </div>
-
-        <div class="skill">
-            <div class="info">
-                <p><span class="lista"></span>Java</p>
-            </div>
-        </div>
-
-        <div class="skill">
-            <div class="info">
-                <p><span class="lista"></span>C#</p>
-            </div>
-        </div>
-
-        <div class="skill">
-            <div class="info">
-                <p><span class="lista"></span>Python</p>
-            </div>
-        </div>
-
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#inicio">Ignacio J. Dahuc</a>
+    <nav class="main-nav" aria-label="Principal">
+      <ul>
+        <li><a href="#datos"><span lang="es">Datos</span><span lang="en">Data</span></a></li>
+        <li><a href="#productos"><span lang="es">Productos</span><span lang="en">Products</span></a></li>
+        <li><a href="#sobre-mi"><span lang="es">Sobre mí</span><span lang="en">About</span></a></li>
+        <li><a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a></li>
+      </ul>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Idioma / Language">
+      <button type="button" class="lang-btn" data-setlang="es" aria-pressed="true">ES</button>
+      <button type="button" class="lang-btn" data-setlang="en" aria-pressed="false">EN</button>
     </div>
+  </div>
+</header>
 
-    <!-- SECCIÓN PORTAFOLIO -->
-    <section id="portfolio">
+<main id="contenido" class="container">
 
-        <h3 class="titulo-seccion">PROYECTOS USANDO HTML Y CSS</h3>
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <p class="eyebrow"><span lang="es">Paso de los Libres, Corrientes · Argentina · Trabajo remoto</span><span lang="en">Paso de los Libres, Corrientes · Argentina · Remote work</span></p>
+    <h1 id="hero-title">Ignacio J. Dahuc</h1>
+    <p class="tagline"><span lang="es">Convierto datos desordenados en decisiones y construyo el software que los genera.</span><span lang="en">I turn messy data into decisions and build the software that produces it.</span></p>
+    <p class="lead"><span lang="es">Siete años a cargo de precios, facturación, stock y presupuestos en una repuestera y taller de motos. Ahí construí el sistema de gestión que el negocio usa todos los días y, este año, analicé diez meses de presupuestos reales con SQL y Python. Hoy desarrollo abmshop y estudio la Licenciatura en Análisis y Gestión de Datos (UNSL, cohorte 2027).</span><span lang="en">Seven years in charge of pricing, invoicing, stock and quotes at a motorcycle parts shop and workshop. There I built the management system the business runs on every day and, this year, analysed ten months of real quotes with SQL and Python. Today I build abmshop and study the B.A. in Data Analysis and Management at UNSL (2027 cohort).</span></p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="casos/presupuestos-motocenter/index.html"><span lang="es">Ver el caso de datos</span><span lang="en">See the data case study</span></a>
+      <a class="btn btn-secondary" href="archivos/CV-Ignacio-Dahuc-JuniorDataAnalyst-EN.pdf" download><span lang="es">Descargar CV (inglés)</span><span lang="en">Download CV (English)</span></a>
+      <a class="btn-link" href="https://www.linkedin.com/in/ignacio-dahuc" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="btn-link" href="https://github.com/nachojd" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </section>
 
-        <div class="fila">
+  <section class="stats" aria-label="Datos clave / Key figures">
+    <div class="stat">
+      <div class="stat-num">7+</div>
+      <div class="stat-label"><span lang="es">años operando precios, stock, facturación e inventario de un negocio real</span><span lang="en">years running pricing, stock, invoicing and inventory for a real business</span></div>
+    </div>
+    <div class="stat">
+      <div class="stat-num"><span lang="es">3.637</span><span lang="en">3,637</span></div>
+      <div class="stat-label"><span lang="es">productos en el catálogo del negocio que administré y digitalicé</span><span lang="en">products in the catalog I managed and digitised for the business</span></div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">121</div>
+      <div class="stat-label"><span lang="es">presupuestos reales analizados (mar–dic 2026)</span><span lang="en">real quotes analysed (Mar–Dec 2026)</span></div>
+    </div>
+    <div class="stat">
+      <div class="stat-num"><span lang="es">48,6%</span><span lang="en">48.6%</span></div>
+      <div class="stat-label"><span lang="es">del monto presupuestado es trabajo: mano de obra y servicios</span><span lang="en">of quoted value is labor and services, not parts</span></div>
+    </div>
+  </section>
 
-            <div class="proyecto">
-                <div class="overlay"></div>
-                <a href="/proyectos/gentle-hair/index.html">
-                    <img  src="img/proyecto1.jpg" alt="">
-                    <div class="info">
-                        <h4>Barberia Gentle Hair</h4>
-                        <p>Diseño Web con HTML y CSS</p>
-                    </div>
-                </a>
-                
-            </div>
+  <section class="section" id="datos" aria-labelledby="datos-title">
+    <p class="kicker">01 · <span lang="es">Datos</span><span lang="en">Data</span></p>
+    <h2 id="datos-title"><span lang="es">Casos con datos reales</span><span lang="en">Case studies with real data</span></h2>
+    <p class="section-lead"><span lang="es">Nada de datasets de juguete: trabajo con datos que ya existen en un negocio y con las decisiones que se pueden tomar con ellos.</span><span lang="en">No toy datasets: I work with data that already exists in a business and the decisions it can support.</span></p>
 
-            <div class="proyecto">
-                <div class="overlay"></div>
-                <a href="/proyectos/recetas-argentinas/index.html">
-                    <img src="img/proyecto2.jpg" alt="">
-                    <div class="info">
-                        <h4>Recetas Argentinas</h4>
-                        <p>Diseño Web con HTML y CSS usando Grid</p>
-                    </div>
-                </a>
-            </div>
+    <article class="feature">
+      <p class="chip-row"><span class="chip">Caso 01 · 2026</span><span class="chip chip-ok"><span lang="es">Informe publicado</span><span lang="en">Report published</span></span></p>
+      <h3><span lang="es">De 121 presupuestos a decisiones</span><span lang="en">From 121 quotes to decisions</span></h3>
+      <p class="meta"><span lang="es">MotoCenter · repuestos y taller de motos · PostgreSQL + Python (pandas, matplotlib)</span><span lang="en">MotoCenter · motorcycle parts &amp; workshop · PostgreSQL + Python (pandas, matplotlib)</span></p>
+      <p><span lang="es">Diez meses de presupuestos escritos a mano: <strong>615 renglones</strong>, <strong>456 descripciones distintas</strong> y <strong>$14,61 millones</strong> presupuestados. Normalicé las descripciones, clasifiqué cada renglón y encontré que <strong>el 48,6% del monto es trabajo</strong> (mano de obra y servicios), no repuestos. La mediana por presupuesto es $65.000 y el promedio $120.759.</span><span lang="en">Ten months of handwritten-style quotes: <strong>615 line items</strong>, <strong>456 distinct descriptions</strong> and <strong>ARS 14.61M</strong> quoted. I normalized the descriptions, classified every line and found that <strong>48.6% of the value is labor and services</strong>, not parts. Median quote ARS 65,000; mean ARS 120,759.</span></p>
+      <p class="small"><span lang="es">El informe incluye método, límites y gráficos. Datos anonimizados; código en SQL + notebook.</span><span lang="en">The report includes method, limits and charts. Anonymised data; code in SQL + notebook.</span></p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="casos/presupuestos-motocenter/index.html"><span lang="es">Leer el informe completo</span><span lang="en">Read the full report</span></a>
+      </div>
+    </article>
 
-        </div>
+    <article class="card card-muted">
+      <p class="chip-row"><span class="chip">Caso 02 · 2026</span><span class="chip chip-amber"><span lang="es">En preparación</span><span lang="en">In progress</span></span></p>
+      <h3><span lang="es">Radar de precios y stock del proveedor</span><span lang="en">Supplier price and stock radar</span></h3>
+      <p><span lang="es">Un scraper guarda a diario el catálogo del proveedor mayorista (precio y estado de stock) y arma el historial de cambios para comparar costos. Lo uso para revisar el nivel de precios de más de 500 productos. El informe está en preparación.</span><span lang="en">A scraper stores the wholesaler's online catalog every day (price and stock status) and builds a change history to compare costs. I use it to review pricing across 500+ products. The report is in progress.</span></p>
+      <p class="stack">Python · PostgreSQL · Docker</p>
+    </article>
+  </section>
 
-        <!-- <div class="fila">
-            
-            <div class="proyecto">
-                <div class="overlay"></div>
-                <img src="img/proyecto1.jpg" alt="">
-                <div class="info">
-                    <h4>Descripción del proyecto</h4>
-                    <p>Diseño web</p>
-                </div>
-            </div>
+  <section class="section" id="productos" aria-labelledby="productos-title">
+    <p class="kicker">02 · <span lang="es">Productos</span><span lang="en">Products</span></p>
+    <h2 id="productos-title"><span lang="es">Software que construí y mantengo</span><span lang="en">Software I built and maintain</span></h2>
+    <p class="section-lead"><span lang="es">Productos en producción o publicados como código abierto, con usuarios reales detrás.</span><span lang="en">Products in production or released as open source, with real users behind them.</span></p>
 
-            <div class="proyecto">
-                <div class="overlay"></div>
-                <img src="img/proyecto1.jpg" alt="">
-                <div class="info">
-                    <h4>Descripción del proyecto</h4>
-                    <p>Diseño web</p>
-                </div>
-            </div>
+    <div class="grid">
+      <article class="card">
+        <p class="chip-row"><span class="chip chip-ok"><span aria-hidden="true">●</span> <span lang="es">En producción</span><span lang="en">Live</span></span></p>
+        <h3>abmshop</h3>
+        <p><span lang="es">Sistema de gestión multi-negocio para comercios chicos: productos, listas de precios, presupuestos, ventas, stock, caja, compras y facturación electrónica ARCA.</span><span lang="en">Multi-business management system for small shops: products, price lists, quotes, sales, stock, cash, purchases and ARCA e-invoicing.</span></p>
+        <p class="stack">FastAPI · Next.js · PostgreSQL · Docker</p>
+        <a class="card-link" href="https://www.abmshop.com.ar" target="_blank" rel="noopener noreferrer"><span lang="es">Ver abmshop.com.ar</span><span lang="en">Visit abmshop.com.ar</span> <span aria-hidden="true">→</span></a>
+      </article>
 
-            <div class="proyecto">
-                <div class="overlay"></div>
-                <img src="img/proyecto1.jpg" alt="">
-                <div class="info">
-                    <h4>Descripción del proyecto</h4>
-                    <p>Diseño web</p>
-                </div>
-            </div>
+      <article class="card">
+        <p class="chip-row"><span class="chip chip-ok"><span aria-hidden="true">●</span> <span lang="es">En producción</span><span lang="en">Live</span></span></p>
+        <h3>MotoCenter</h3>
+        <p><span lang="es">Tienda pública de repuestos para motos: catálogo de más de 3.600 productos, búsqueda, filtros y consultas por WhatsApp.</span><span lang="en">Public motorcycle parts store: a 3,600+ product catalog with search, filters and WhatsApp enquiries.</span></p>
+        <p class="stack">Next.js · PostgreSQL · Docker</p>
+        <a class="card-link" href="https://www.motocenter.com.ar" target="_blank" rel="noopener noreferrer"><span lang="es">Ver motocenter.com.ar</span><span lang="en">Visit motocenter.com.ar</span> <span aria-hidden="true">→</span></a>
+      </article>
 
-        </div>
+      <article class="card">
+        <p class="chip-row"><span class="chip chip-ok"><span aria-hidden="true">●</span> <span lang="es">En vivo</span><span lang="en">Live</span></span></p>
+        <h3>Vale Cuatro</h3>
+        <p><span lang="es">Truco argentino online en tiempo real: partidas 1v1 con servidor autoritativo, bot, ranking ELO y cosméticos (sin pay-to-win).</span><span lang="en">Online Argentine Truco in real time: 1v1 matches with a server-authoritative engine, a bot, ELO ranking and cosmetics (no pay-to-win).</span></p>
+        <p class="stack">TypeScript · Fastify · Socket.IO · React · Three.js · PostgreSQL</p>
+        <a class="card-link" href="https://valecuatro.online" target="_blank" rel="noopener noreferrer"><span lang="es">Ver valecuatro.online</span><span lang="en">Visit valecuatro.online</span> <span aria-hidden="true">→</span></a>
+      </article>
 
-        <div class="fila">
-            
-            <div class="proyecto">
-                <div class="overlay"></div>
-                <img src="img/proyecto1.jpg" alt="">
-                <div class="info">
-                    <h4>Descripción del proyecto</h4>
-                    <p>Diseño web</p>
-                </div>
-            </div>
+      <article class="card">
+        <p class="chip-row"><span class="chip"><span lang="es">Código abierto</span><span lang="en">Open source</span></span></p>
+        <h3>ytm-wmp</h3>
+        <p><span lang="es">Reproductor nativo de YouTube Music para Linux, escrito en Go, con soporte para skins clásicas de Winamp 2.x.</span><span lang="en">Linux-native YouTube Music desktop player written in Go, with support for classic Winamp 2.x skins.</span></p>
+        <p class="stack">Go · Linux</p>
+        <a class="card-link" href="https://github.com/nachojd/ytm-wmp" target="_blank" rel="noopener noreferrer"><span lang="es">Ver en GitHub</span><span lang="en">View on GitHub</span> <span aria-hidden="true">→</span></a>
+      </article>
 
-            <div class="proyecto">
-                <div class="overlay"></div>
-                <img src="img/proyecto1.jpg" alt="">
-                <div class="info">
-                    <h4>Descripción del proyecto</h4>
-                    <p>Diseño web</p>
-                </div>
-            </div>
+      <article class="card">
+        <p class="chip-row"><span class="chip"><span lang="es">Código abierto</span><span lang="en">Open source</span></span></p>
+        <h3>OpenEqualizer</h3>
+        <p><span lang="es">Ecualizador de audio de 10 bandas para Android, inspirado en FxSound.</span><span lang="en">10-band system-wide audio equalizer for Android, inspired by FxSound.</span></p>
+        <p class="stack">Kotlin · Jetpack Compose · DSP</p>
+        <a class="card-link" href="https://github.com/nachojd/OpenEqualizer" target="_blank" rel="noopener noreferrer"><span lang="es">Ver en GitHub</span><span lang="en">View on GitHub</span> <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </section>
 
-            <div class="proyecto">
-                <div class="overlay"></div>
-                <img src="img/proyecto1.jpg" alt="">
-                <div class="info">
-                    <h4>Descripción del proyecto</h4>
-                    <p>Diseño web</p>
-                </div>
-            </div> -->
+  <section class="section" id="sobre-mi" aria-labelledby="sobre-title">
+    <p class="kicker">03 · <span lang="es">Sobre mí</span><span lang="en">About</span></p>
+    <h2 id="sobre-title"><span lang="es">Quién soy y cómo trabajo</span><span lang="en">Who I am and how I work</span></h2>
+    <div class="about-grid">
+      <div>
+        <p><span lang="es">Soy Ignacio Dahuc, de Paso de los Libres, Corrientes. Trabajé siete años en MotoCenter, una repuestera y taller de motos: facturación, presupuestos, inventario, precios y atención al público. De tanto ordenar planillas terminé construyendo el sistema que el negocio usa todos los días, y después abmshop para otros comercios. Estudio a distancia la Licenciatura en Análisis y Gestión de Datos en la UNSL (cohorte 2027) y aprendo todos los días con proyectos reales.</span><span lang="en">I'm Ignacio Dahuc, from Paso de los Libres, Argentina. I worked seven years at MotoCenter, a motorcycle parts shop and workshop: invoicing, quotes, inventory, pricing and customer service. Organising spreadsheets led me to build the system the business runs on every day, and later abmshop for other shops. I study Data Analysis and Management at UNSL (distance learning, 2027 cohort) and learn every day through real projects.</span></p>
+        <h3><span lang="es">Cómo trabajo</span><span lang="en">How I work</span></h3>
+        <ul class="plain-list">
+          <li><span lang="es"><strong>Autodidacta y orientado a producción:</strong> primero algo que funciona en un negocio real, después escalar.</span><span lang="en"><strong>Self-taught and production-first:</strong> something that works in a real business first, scaling later.</span></li>
+          <li><span lang="es"><strong>Prefiero construir mis propias herramientas:</strong> Linux, Docker, PostgreSQL y servidores propios antes que depender de un SaaS.</span><span lang="en"><strong>I prefer to build and own my tools:</strong> Linux, Docker, PostgreSQL and my own servers over depending on SaaS.</span></li>
+          <li><span lang="es"><strong>IA todos los días</strong> para programar, investigar y documentar; me importa entender lo que produce.</span><span lang="en"><strong>AI every day</strong> to code, research and document; I care about understanding what it produces.</span></li>
+        </ul>
+      </div>
+      <aside aria-label="Formación y herramientas / Education and tools">
+        <h3><span lang="es">Formación</span><span lang="en">Education</span></h3>
+        <ul class="plain-list">
+          <li><span lang="es"><strong>UNSL</strong> — Licenciatura en Análisis y Gestión de Datos (a distancia), cohorte 2027 · inscripto.</span><span lang="en"><strong>UNSL</strong> — B.A. in Data Analysis and Management (distance), 2027 cohort · enrolled.</span></li>
+          <li><span lang="es"><strong>Oracle Next Education (Alura Latam)</strong> — Desarrollo Web, 2022–2023.</span><span lang="en"><strong>Oracle Next Education (Alura Latam)</strong> — Web Development, 2022–2023.</span></li>
+          <li><span lang="es"><strong>Pareto Talent</strong> — Executive Assistant Bootcamp, 2026: CRM, Google Workspace, ClickUp, SOPs.</span><span lang="en"><strong>Pareto Talent</strong> — Executive Assistant Bootcamp, 2026: CRM, Google Workspace, ClickUp, SOPs.</span></li>
+          <li><span lang="es"><strong>UTN San Rafael</strong> — Tecnicatura en Programación (un año, 2023) · freeCodeCamp C#.</span><span lang="en"><strong>UTN San Rafael</strong> — Programming coursework (one year, 2023) · freeCodeCamp C#.</span></li>
+        </ul>
+        <h3><span lang="es">Herramientas</span><span lang="en">Tools</span></h3>
+        <ul class="chips">
+          <li>SQL · PostgreSQL</li>
+          <li>Python · pandas</li>
+          <li>FastAPI</li>
+          <li>TypeScript · Next.js</li>
+          <li>React</li>
+          <li>Docker</li>
+          <li>Linux</li>
+          <li>Git · GitHub</li>
+          <li>Excel · Google Sheets</li>
+          <li>matplotlib</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
 
-        </div>
+  <section class="section" id="contacto" aria-labelledby="contacto-title">
+    <p class="kicker">04 · <span lang="es">Contacto</span><span lang="en">Contact</span></p>
+    <div class="contact-card">
+      <h2 id="contacto-title"><span lang="es">¿Hablamos?</span><span lang="en">Let's talk</span></h2>
+      <p><span lang="es">Estoy abierto a roles remotos de analista de datos junior y desarrollo full-stack. Trabajo desde Paso de los Libres, Argentina (UTC-3), y estoy cómodo con horarios de Argentina o de Estados Unidos.</span><span lang="en">I'm open to remote junior data analyst and full-stack roles. I work from Paso de los Libres, Argentina (UTC-3) and I'm comfortable with Argentine or US hours.</span></p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:ignaciodahuccontacto@gmail.com">ignaciodahuccontacto@gmail.com</a>
+        <a class="btn btn-secondary" href="archivos/CV-Ignacio-Dahuc-JuniorDataAnalyst-EN.pdf" download><span lang="es">Descargar CV (inglés)</span><span lang="en">Download CV (English)</span></a>
+      </div>
+      <p class="small"><a href="https://www.linkedin.com/in/ignacio-dahuc" target="_blank" rel="noopener noreferrer">linkedin.com/in/ignacio-dahuc</a> · <a href="https://github.com/nachojd" target="_blank" rel="noopener noreferrer">github.com/nachojd</a></p>
+    </div>
+  </section>
 
-        
-    </section>
+</main>
 
-
-    <!-- SECCIÓN CONTACTO -->
-    <!-- <section id="contacto">
-        <h3 class="titulo-seccion">CONTACTAME</h3>
-        <div class="contenedor-form">
-            <form>
-                <div class="fila mitad">
-                    <input type="text" placeholder="Name" class="input-mitad">
-                    <input type="text" placeholder="E-Mail" class="input-mitad">
-                </div>
-                <div class="fila">
-                    <input type="text" placeholder="Tema.." class="input-full">
-                </div>
-                <div class="fila">
-                    <textarea name="" id="" cols="30" rows="10" placeholder="Your Message..." class="input-full"></textarea>
-                </div>
-                <input type="submit" value="Send Message" class="btn-enviar">
-            </form>
-        </div>
-    </section> -->
-
-    <!-- SECCIÓN FOOTER -->
-    <footer>
-        <p>Todos los derechos reservados - 2023</p>
-        <!-- <div class="redes">
-            <a href="#"><i class="fa-brands fa-youtube"></i></a>
-            <a href="#"><i class="fa-brands fa-facebook"></i></a>
-            <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
-        </div> -->
-    </footer>
-
-    <script src="/script.js"></script>
-
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Ignacio J. Dahuc · Paso de los Libres, Argentina</p>
+    <p><span lang="es">Hecho con HTML, CSS y JavaScript. Sin frameworks.</span><span lang="en">Built with plain HTML, CSS and JavaScript. No frameworks.</span></p>
+  </div>
+</footer>
 </body>
-
 </html>

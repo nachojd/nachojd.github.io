@@ -1,41 +1,53 @@
-//Función que aplica el estilo a la opción seleccionada en el menú y quita la previamente seleccionada
-function seleccionar(link){
-    var opciones = document.querySelectorAll('#links a');
-    opciones[0].className = "";
-    opciones[1].className = "";
-    opciones[2].className = "";
-    opciones[3].className = "";
-    opciones[4].className = "";
-    link.className = "seleccionado";
+(function () {
+  "use strict";
 
-    //Hacemos desaparecer el menú una vez que se ha seleccionado una opción en el modo responsive
-    var x = document.getElementById("nav");
-    x.className = "";
-}
+  var KEY = "nachojd_lang";
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll("[data-setlang]");
 
-//Función que muestra el menú responsive
-function responsiveMenu(){
-    var x = document.getElementById("nav");
-    if(x.className===""){
-        x.className = "responsive";
-    }else{
-        x.className = "";
+  function readStored() {
+    try { return window.localStorage.getItem(KEY); } catch (e) { return null; }
+  }
+
+  function store(lang) {
+    try { window.localStorage.setItem(KEY, lang); } catch (e) { /* sin storage: no pasa nada */ }
+  }
+
+  function apply(lang, persist) {
+    if (lang !== "es" && lang !== "en") { lang = "es"; }
+    root.setAttribute("data-lang", lang);
+    root.setAttribute("lang", lang);
+
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute("aria-pressed", String(buttons[i].getAttribute("data-setlang") === lang));
     }
-}
 
-//Detecto el scrolling para aplicar la animación de las barras de habilidades
-window.onscroll = function(){
-    efectoHabilidades()
-};
-
-//Función que aplica la animación de la barra de habilidades
-function efectoHabilidades(){
-    var skills = document.getElementById("skills");
-    var distancia_skills = window.innerHeight - skills.getBoundingClientRect().top;
-    if(distancia_skills >=300){
-        document.getElementById("html").classList.add("barra-progreso1");
-        document.getElementById("js").classList.add("barra-progreso2");
-        document.getElementById("bd").classList.add("barra-progreso3");
-        document.getElementById("php").classList.add("barra-progreso4");
+    var nodes = document.querySelectorAll("[data-es][data-en]");
+    for (var j = 0; j < nodes.length; j++) {
+      var el = nodes[j];
+      var value = el.getAttribute("data-" + lang);
+      if (el.tagName === "META") {
+        el.setAttribute("content", value);
+      } else if (el.tagName === "TITLE") {
+        document.title = value;
+      }
     }
-}
+
+    if (persist) { store(lang); }
+  }
+
+  for (var k = 0; k < buttons.length; k++) {
+    buttons[k].addEventListener("click", function () {
+      apply(this.getAttribute("data-setlang"), true);
+    });
+  }
+
+  var stored = readStored();
+  if (stored === "es" || stored === "en") {
+    apply(stored, false);
+  } else if (navigator.language && navigator.language.toLowerCase().indexOf("en") === 0) {
+    apply("en", false);
+  } else {
+    apply("es", false);
+  }
+})();
